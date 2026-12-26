@@ -142,3 +142,7 @@ cargo test -- --ignored
 
 - [Depth Pro 2](https://github.com/apple-aiml-research/ml-depth-pro-2) by Apple does the depth estimation. Its model weights are released for non-commercial research use only; read its license before using them for anything else.
 - [egui / eframe](https://github.com/emilk/egui) for the UI, [cpal](https://github.com/RustAudio/cpal) for audio capture, [colorous](https://github.com/dtolnay/colorous) for the color maps, [rfd](https://github.com/PolyMeilex/rfd) for file dialogs, and [FFmpeg](https://ffmpeg.org) for encoding.
+
+## License
+
+DepthFilter's own code is under the [MIT License](LICENSE). That does not cover the Depth Pro 2 code or model weights, which keep their own licenses.
