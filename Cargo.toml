@@ -1,0 +1,10 @@
+[package]
+name = "depthfilter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+colorous = "1.0.16"
+cpal = "0.18"
+eframe = "0.37.0"
+rfd = "0.18.0"
